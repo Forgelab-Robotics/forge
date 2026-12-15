@@ -245,7 +245,7 @@ Environment per package family and add the matching trusted publisher to each
 PyPI project (or as a pending publisher before the first upload). For Msgs:
 
 ```text
-Owner: PhyAgentOS
+Owner: Forgelab-Robotics
 Repository: forge
 Workflow: publish-pypi.yml
 Environment: pypi-msgs
